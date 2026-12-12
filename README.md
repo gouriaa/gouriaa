@@ -44,8 +44,7 @@ Simple Python utilities for learning programming and automating basic IT tasks.
 ## Contact
 
 - **GitHub:** [gouriaa](https://github.com/gouriaa)
-- **Email:** YOUR_EMAIL
-- **LinkedIn:** YOUR_LINKEDIN_URL
+- **Email:** ayoubgouria@gmail.com
 
 ---
 
